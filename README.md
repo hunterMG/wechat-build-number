@@ -12,6 +12,14 @@ These versions come from the [Homebrew Cask `wechat.rb` commit history](https://
 
 | Official website public version | Internal build number |
 | --- | ---: |
+| 4.2.2.13 | 270861 |
+| 4.2.1.100 | 270692 |
+| 4.2.1.99 | 270691 |
+| 4.2.1.98 | 270690 |
+| 4.2.1.96 | 270688 |
+| 4.2.1.12 | 270604 |
+| 4.2.1.9 | 270601 |
+| 4.2.0.54 | 270390 |
 | 4.2.0.17 | 270353 |
 | 4.2.0.16 | 270352 |
 | 4.2.0.15 | 270351 |
@@ -120,6 +128,8 @@ These public versions come from the [WeChat Mac App Store version history](https
 
 | MAS public version | Internal build number |
 | --- | ---: |
+| 4.2.1 | — |
+| 4.2.0 | — |
 | 4.1.15 | — |
 | 4.1.13 | — |
 | 4.1.11 | — |
